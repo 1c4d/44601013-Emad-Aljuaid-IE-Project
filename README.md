@@ -6,7 +6,7 @@
 | **Student Name** | Emad Aljuaid |
 | **Student ID** | 44601013 |
 | **Project Title** | RateVend - Supplier Efficiency Evaluation |
-| **Python File Name** | `supplier_evaluation (10).py` |
+| **Python File Name** | `supplier_evaluation.py` |
 | **Source / Reference** | Original Idea |
 
 ---
@@ -59,7 +59,7 @@
 
 ```bash
 pip install openpyxl reportlab
-python "supplier_evaluation (10).py"
+python "supplier_evaluation.py"
 ```
 
 ---
