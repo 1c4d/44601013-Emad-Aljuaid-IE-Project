@@ -130,6 +130,6 @@ python "supplier_evaluation.py"
 **5) اختبار بمدخلات مختلفة:** عند خفض وزن Unit Cost إلى 0.15 ورفع وزن Defect Rate إلى 0.35، يتصدر Riyadh Tooling بدرجة 85.00 مقابل 81.73 لمورد Taif Fasteners (الفارق +3.27). هذا منطقي لأن Riyadh Tooling هو الأعلى تكلفة والأقل عيوبًا بين الموردين العشرة.
 
 ### Execution Screenshot (لقطة شاشة للنتائج)
-تبويب Overview بعد تحميل `[supplier_evaluation_test_data.xlsx]` والضغط على Calculate:
+تبويب Overview بعد تحميل `supplier_evaluation_test_data.xlsx` والضغط على Calculate:
 
 ![Program Output](output.png)
