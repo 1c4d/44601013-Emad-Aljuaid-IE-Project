@@ -6,7 +6,7 @@
 | **Student Name** | Emad Aljuaid |
 | **Student ID** | 44601013 |
 | **Project Title** | RateVend - Supplier Efficiency Evaluation |
-| **Python File Name** | (`supplier_evaluation.py`) |
+| **Python File Name** | `(supplier_evaluation.py)` |
 | **Source / Reference** | Original Idea |
 
 ---
